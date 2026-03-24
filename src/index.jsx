@@ -1,0 +1,6 @@
+export {default as Header} from './Componants/Header'
+export {default as Home} from './Componants/Home'
+export {default as WhatWeDo} from './Componants/WhatWeDo'
+export {default as Testimonials} from './Componants/Testimonials'
+export {default as Gallery} from './Componants/Gallery'
+export {default as ContactUs} from './Componants/ContactUs'

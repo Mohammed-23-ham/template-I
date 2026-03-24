@@ -1,0 +1,166 @@
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.w-15 {
+  width: 15%;
+}
+
+.main-color {
+  color: #37a;
+}
+
+.header {
+  transition: 0.5s;
+  z-index: 100;
+}
+
+.home {
+  height: 100vb;
+  background-image: url(/src/assets/imgs/infinite-loop-01.jpg);
+  background-size: cover;
+}
+
+.menu-btn {
+  display: none;
+  transition: 0.5s;
+}
+
+.links {
+  transition: 0.5s;
+  display: flex;
+}
+
+.links-menu {
+  z-index: 1000;
+  border: 1px solid #37a;
+  transition: 0.5s;
+  top: 40px;
+  left: 70%;
+  transition: 0.5s;
+}
+
+.menu-item {
+  color: black;
+  transition: all 0.5s;
+}
+
+.menu-item:hover {
+  color: white;
+  background-color: #37a;
+}
+
+.home-text {
+  max-width: 400px;
+  margin: 2px;
+  font-size: 20px;
+  text-shadow: 0px 10px 50px #ac7a29;
+}
+
+.swiper {
+  width: 90%;
+}
+
+.swiper-slide {
+  margin: 2.5rem 1rem;
+  transition: 0.5s;
+  max-height: 250px;
+  max-width: 220px;
+}
+
+.gallery-img {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease;
+  cursor: pointer;
+  z-index: 0;
+}
+
+.swiper-slide:hover .gallery-img {
+  transition: 0.5s;
+}
+
+.after-img {
+  transition: 0.5s;
+  opacity: 0;
+  bottom: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+  cursor: pointer;
+}
+
+.swiper-slide:hover .after-img {
+  opacity: 1;
+  position: relative;
+  background-color: rgba(0, 0, 200, 0.3);
+  z-index: 1;
+}
+
+/* 
+.gallery-img::after:hover {
+    content: '';
+    width: 200px;
+    height: 250px;
+    background-color: rgba(0, 0, 100, 0.9);
+} */
+
+.arrow-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  margin-top: 20px;
+  background-color: #357;
+  transition: 0.5s;
+}
+
+.arrow-icon:hover {
+  background-color: #246;
+  width: 70px;
+  height: 70px;
+}
+
+.testimoials {
+  background-image: url("/src/assets/imgs/infinite-loop-02.jpg");
+  background-size: cover;
+}
+
+.contact-us {
+  background-image: url('/src/assets/imgs/infinite-loop-03.jpg');
+  background-size: cover;
+  height: 100vb;
+}
+
+.w-400 {
+  width: 400px;
+}
+
+.footer {
+  height: 10px;
+}
+
+@media (max-width: 960px) {
+  .menu-btn {
+    display: block;
+  }
+  .links {
+    display: none;
+  }
+}
+@keyframes infinite-arrow {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
