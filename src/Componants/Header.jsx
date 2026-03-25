@@ -17,7 +17,7 @@ export default function Header({ scroll }) {
 
     return (
         <>
-            <div className={`header d-flex justify-content-between flex-row position-fixed w-100 fs-5 px-5 py-1 ${scroll ? 'bg-white text-dark' : 'bg-transparent text-light'}`}>
+            <div className={`header d-flex justify-content-between flex-row position-fixed w-100 fs-5 px-3 px-md-5 py-1 ${scroll ? 'bg-white main-color' : 'bg-transparent text-light'}`}>
                 <span>Infinite Loop</span>
                 <div className='d-flex gap-5'>
                     <span
@@ -38,7 +38,7 @@ export default function Header({ scroll }) {
                     </div>
                 </div>
             </div>
-            <div className={`${menState} w-25 links-menu position-fixed porder-1 bg-light p-2 rounded`}>
+            <div className={`${menState} w-75 links-menu position-fixed top-0 end-0 bg-light p-2 rounded`}>
                 <div className='h-100 d-flex flex-column justify-content-center align-content-end'>
                     <a href='#home' onClick={(e) => { e.preventDefault(); scrollToSection('home'); }} className='menu-item text-decoration-none'>Home</a>
                     <br />

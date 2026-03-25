@@ -17,7 +17,7 @@ a {
 }
 
 .home {
-  height: 100vb;
+  height: 100vh;
   background-image: url(/src/assets/imgs/infinite-loop-01.jpg);
   background-size: cover;
 }
@@ -42,7 +42,6 @@ a {
 }
 
 .menu-item {
-  color: black;
   transition: all 0.5s;
 }
 
@@ -134,15 +133,26 @@ a {
 .contact-us {
   background-image: url('/src/assets/imgs/infinite-loop-03.jpg');
   background-size: cover;
-  height: 100vb;
+  height: 100vh;
 }
 
 .w-400 {
   width: 400px;
 }
 
+.w-md-400 {
+  width: 400px;
+}
+
+@media (max-width: 768px) {
+  .w-md-400 {
+    width: 100% !important;
+    max-width: 300px;
+  }
+}
+
 .footer {
-  height: 10px;
+  height: auto;
 }
 
 @media (max-width: 960px) {
@@ -151,6 +161,98 @@ a {
   }
   .links {
     display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-text {
+    font-size: 16px;
+    max-width: 300px;
+  }
+
+  .arrow-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+
+  .arrow-icon:hover {
+    width: 50px;
+    height: 50px;
+  }
+
+  .swiper {
+    width: 95%;
+  }
+
+  .swiper-slide {
+    margin: 1rem 0.5rem;
+    max-height: 200px;
+    max-width: 180px;
+  }
+
+  .w-400 {
+    width: 100% !important;
+    max-width: 300px;
+  }
+
+  .form-section {
+    flex-direction: column !important;
+  }
+
+  .info-side {
+    align-items: center !important;
+  }
+
+  .row.mx-5 {
+    margin-left: 1rem !important;
+    margin-right: 1rem !important;
+  }
+
+  .fs-5.mx-5 {
+    margin-left: 1rem !important;
+    margin-right: 1rem !important;
+  }
+
+  .header .px-5 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .links-menu {
+    left: 60%;
+    width: 35%;
+  }
+}
+
+@media (max-width: 480px) {
+  .home h1 {
+    font-size: 2rem;
+  }
+
+  .home-text {
+    font-size: 14px;
+    max-width: 250px;
+  }
+
+  .arrow-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+  }
+
+  .swiper-slide {
+    max-height: 150px;
+    max-width: 140px;
+  }
+
+  .links-menu {
+    left: 50%;
+    width: 45%;
+  }
+
+  .fs-4 {
+    font-size: 1rem !important;
   }
 }
 @keyframes infinite-arrow {
